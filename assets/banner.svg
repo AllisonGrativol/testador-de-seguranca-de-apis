@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Testador de Segurança de APIs — MVP funcional">
+  <defs>
+    <linearGradient id="fundo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#160b2e"/>
+      <stop offset="0.6" stop-color="#3b1470"/>
+      <stop offset="1" stop-color="#0f766e"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" fill="url(#fundo)"/>
+  <!-- chaves de JSON e endpoints -->
+  <text x="860" y="215" font-family="Consolas, Menlo, monospace" font-size="170" font-weight="700" fill="#2dd4bf" opacity="0.85">{</text>
+  <text x="1045" y="215" font-family="Consolas, Menlo, monospace" font-size="170" font-weight="700" fill="#2dd4bf" opacity="0.85">}</text>
+  <g font-family="Consolas, Menlo, monospace" font-size="21" fill="#e9d5ff">
+    <text x="955" y="118">"auth": 401,</text>
+    <text x="955" y="152">"cors": "ok"</text>
+  </g>
+  <g font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="16" fill="#99f6e4" text-anchor="middle">
+    <text x="985" y="272">GET · OPTIONS · sem credencial</text>
+  </g>
+  <text x="70" y="112" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="50" font-weight="700" fill="#ffffff">Testador de Segurança de APIs</text>
+  <text x="72" y="162" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="25" fill="#ede9fe">Autenticação, CORS e limites — só na sua API ou laboratório</text>
+  <text x="72" y="202" font-family="Consolas, Menlo, monospace" font-size="20" fill="#5eead4">python3 src/main.py --simular</text>
+  <g>
+    <rect x="72" y="230" width="215" height="40" rx="20" fill="#16a34a"/>
+    <circle cx="98" cy="250" r="7" fill="#ffffff"/>
+    <text x="114" y="257" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#ffffff">MVP FUNCIONAL</text>
+  </g>
+  <text x="308" y="257" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="19" fill="#ccfbf1">16 testes passando · Python · sem dependências</text>
+<g aria-label="logotipo"><rect x="1088" y="18" width="94" height="94" rx="24" fill="#166534" stroke="#ffffff" stroke-opacity="0.5" stroke-width="2"/><text x="1135" y="82" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="44" font-weight="700" fill="#ffffff">⚿</text></g>
+</svg>
